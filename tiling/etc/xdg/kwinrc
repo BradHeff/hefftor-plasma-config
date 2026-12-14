@@ -38,3 +38,6 @@ SpecialDim=35
 # names a ~/.local path this system-wide install does not use) stays off.
 # "hyprkwin-shortcuts check" still lists any clash.
 WarnKeyConflicts=false
+# The Plasma splash and screen locker must never be tiled or bordered.
+# (Older HyprKwin text form; HyprKwin moves it into its rule list.)
+WindowRules=float, class:^(ksplashqml)$\nnoborder, class:^(ksplashqml)$\nfloat, class:^(kscreenlocker_greet)$\nnoborder, class:^(kscreenlocker_greet)$
