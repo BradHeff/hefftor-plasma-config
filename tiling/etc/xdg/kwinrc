@@ -33,3 +33,8 @@ ActiveBorderColor=196,58,208
 ActiveBorderColor2=108,99,255
 BorderGradientAngle=45
 SpecialDim=35
+# hefftor-hyprkwin-keys hands the clashing keys over at the first login,
+# so HyprKwin's own "keys still belong to other shortcuts" notice (which
+# names a ~/.local path this system-wide install does not use) stays off.
+# "hyprkwin-shortcuts check" still lists any clash.
+WarnKeyConflicts=false
