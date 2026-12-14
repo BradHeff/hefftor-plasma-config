@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=HyprKwin keys
+Comment=Give HyprKwin its keyboard shortcuts at the first login
+Exec=/usr/bin/hefftor-hyprkwin-keys
+OnlyShowIn=KDE;
+NoDisplay=true
+X-KDE-autostart-phase=2

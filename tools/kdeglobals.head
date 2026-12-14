@@ -1,0 +1,26 @@
+# HefftorLinux Plasma defaults (hefftor-plasma-config). A user's own
+# ~/.config/kdeglobals wins over this file.
+# The [Colors:*] groups below are made by tools/make-kdeglobals.py from the
+# Hefftor-Dark colour scheme in hefftor-dark-theme.
+
+[General]
+ColorScheme=HefftorDark
+font=Roboto,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+menuFont=Roboto,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+toolBarFont=Roboto,10,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+smallestReadableFont=Roboto,9,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+fixed=Hack,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1
+TerminalApplication=konsole
+TerminalService=org.kde.konsole.desktop
+AccentColor=176,59,212
+
+[Icons]
+Theme=Tela-purple-dark
+
+[KDE]
+LookAndFeelPackage=@LNF@
+widgetStyle=Breeze
+SingleClick=false
+
+[WM]
+activeFont=Roboto,11,-1,5,600,0,0,0,0,0,0,0,0,0,0,1
