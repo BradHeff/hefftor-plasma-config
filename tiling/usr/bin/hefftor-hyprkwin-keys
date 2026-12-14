@@ -1,0 +1,34 @@
+#!/bin/sh
+# Hand Plasma's clashing shortcuts (Meta+1..0, Meta+Left, Meta+Tab, ...) to
+# HyprKwin once, at a user's first Plasma login. Uses HyprKwin's own tool,
+# which first backs every shortcut up to ~/.local/share/hyprkwin/, so
+# 'hyprkwin-shortcuts.py restore' gives them back.
+#
+#   hefftor-hyprkwin-keys          first login only (the autostart entry)
+#   hefftor-hyprkwin-keys --force  run again
+set -u
+state="${XDG_STATE_HOME:-$HOME/.local/state}/hefftorlinux"
+marker="$state/hyprkwin-keys-done"
+tool=/usr/share/kwin/scripts/hyprkwin/contents/tools/hyprkwin-shortcuts.py
+
+[ "${1:-}" = "--force" ] && rm -f "$marker"
+[ -e "$marker" ] && exit 0
+[ -r "$tool" ] || exit 0
+
+# Wait (up to a minute) for kglobalaccel and for HyprKwin to be loaded,
+# so its shortcuts exist before they are given keys.
+i=0
+while [ $i -lt 60 ]; do
+    if qdbus6 org.kde.kglobalaccel /kglobalaccel >/dev/null 2>&1 &&
+       [ "$(qdbus6 org.kde.KWin /Scripting org.kde.kwin.Scripting.isScriptLoaded hyprkwin 2>/dev/null)" = "true" ]; then
+        break
+    fi
+    i=$((i + 1))
+    sleep 1
+done
+sleep 2
+
+python3 "$tool" backup >/dev/null 2>&1
+if python3 "$tool" apply; then
+    mkdir -p "$state" && touch "$marker"
+fi

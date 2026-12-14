@@ -1,0 +1,35 @@
+# HefftorLinux Plasma-Tiling defaults (hefftor-plasma-tiling-config)
+[org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze
+ButtonsOnLeft=
+ButtonsOnRight=X
+
+[Desktops]
+Number=1
+Rows=1
+
+[Windows]
+Placement=Centered
+
+[Effect-overview]
+BorderActivate=9
+
+# HyprKwin (https://github.com/DGBooth/HyprKwin, by dgbooth, GPL-3.0-or-later)
+# and its animations effect, on from the first login.
+[Plugins]
+hyprkwinEnabled=true
+hyprkwinanimationsEnabled=true
+
+# Hefftor look: logo-gradient focus border with rounded corners, roomy gaps,
+# and the scratchpad (Meta+S) dims what is behind it.
+[Script-hyprkwin]
+GapsIn=6
+GapsOut=12
+BorderSize=3
+BorderRadius=10
+ActiveBorderSource=2
+ActiveBorderColor=196,58,208
+ActiveBorderColor2=108,99,255
+BorderGradientAngle=45
+SpecialDim=35

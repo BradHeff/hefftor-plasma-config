@@ -1,0 +1,4 @@
+# HefftorLinux Plasma defaults: the Breeze Plasma style takes its colours
+# from the Hefftor-Dark colour scheme in kdeglobals.
+[Theme]
+name=default

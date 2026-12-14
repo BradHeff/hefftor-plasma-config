@@ -1,0 +1,8 @@
+# Breeze window decorations for HefftorLinux: no outline, Hefftor-Dark title bars
+[Common]
+OutlineIntensity=OutlineOff
+ShadowSize=ShadowLarge
+
+[Windeco]
+DrawBackgroundGradient=false
+TitleAlignment=AlignCenterFullWidth

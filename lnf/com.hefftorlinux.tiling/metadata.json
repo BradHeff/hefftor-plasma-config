@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [ { "Name": "Brad Heffernan" } ],
+        "Category": "",
+        "Description": "Hefftor-Dark with a slim top panel, for automatic tiling with HyprKwin",
+        "Id": "com.hefftorlinux.tiling",
+        "License": "GPL-3.0-or-later",
+        "Name": "HefftorLinux Tiling",
+        "Version": "1.0",
+        "Website": "https://hefftorlinux.com"
+    },
+    "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [ { "Name": "Brad Heffernan" } ],
+        "Category": "",
+        "Description": "Hefftor-Dark colours, Tela purple icons and the HefftorLinux bottom panel",
+        "Id": "com.hefftorlinux.desktop",
+        "License": "GPL-3.0-or-later",
+        "Name": "HefftorLinux",
+        "Version": "1.0",
+        "Website": "https://hefftorlinux.com"
+    },
+    "X-Plasma-APIVersion": "2"
+}
